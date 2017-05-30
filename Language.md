@@ -22,7 +22,7 @@ namespace example_mod {
 ```
 
 More detail about different language constructs can be found here:
-* [[Namespaces]]
-* [[Fields]]
-* [[Functions]]
-* [[Statements]]
+* [Namespaces](Namespaces)
+* [Fields](Fields)
+* [Functions](Functions)
+* [Statements](Statements)
