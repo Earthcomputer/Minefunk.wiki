@@ -21,7 +21,7 @@ $say Killed 100%% of %mobType% within %radius% blocks.
 For a list of Minecraft commands see the [Minecraft Wiki](https://minecraft.gamepedia.com/Commands)
 
 ### The function call statement
-This statement calls a function defined elsewhere in the `funk` file, in another `funk` file or in the standard library. It consists of the function name, followed by the arguments to be passed to the function in `()` parentheses, followed by a semicolon. If there are no arguments to pass to the function, the close parenthesis appears directly after the open parenthesis. See also [Functions](Languange/Functions).
+This statement calls a function defined elsewhere in the `funk` file, in another `funk` file or in the standard library. It consists of the function name, followed by the arguments to be passed to the function in `()` parentheses, followed by a semicolon. If there are no arguments to pass to the function, the close parenthesis appears directly after the open parenthesis. See also [[Functions]].
 
 If the called function is `inline`, the contents of the called function will be copied to replace the function call statement. Otherwise, a `function` command is generated.
 
@@ -33,7 +33,7 @@ std::print("Hello World!");
 ### The variable declaration statement
 This statement declares a variable local to the function or block statement it is being declared in.
 
-It behaves almost identically to a field declaration (see [Fields](Language/Fields)), except that the variable cannot be accessed from outside the function or block statement and can share the same name with other variables in other block statements; this means that the variable cannot be qualified by the `::` double colon namespace operator.
+It behaves almost identically to a field declaration (see [[Fields]]), except that the variable cannot be accessed from outside the function or block statement and can share the same name with other variables in other block statements; this means that the variable cannot be qualified by the `::` double colon namespace operator.
 ```
 const string text = "Hello World!";
 ```
