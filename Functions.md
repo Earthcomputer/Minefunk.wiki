@@ -10,7 +10,7 @@ where `modifiers` are a list of modifiers of the function, `return-type` is the 
 ## Contract
 The relationship between the parameters and the return type can be thought of a contract. If the function is given valid parameters, then the caller can expect the function will return a valid value from the procedure. For example, a standard function to print to the chat is defined as follows:
 ```
-inline void print(string message) {
+inline void print(const string message) {
   $tellraw @a %message%
 }
 ```
@@ -25,5 +25,5 @@ The return type is the [[Data Type]] of the value that the function will return.
 ## Parameters
 A parameter is defined a bit like a variable:
 ```
-data-type parameter-name
+modifiers data-type parameter-name
 ```
